@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+ <style>
+        .parent{
+            border: 2px solid red;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            height: 2500px;
+            
+        }
+        .child1{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height:200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child2{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:blue;
+            margin: 15px;
+        }
+        .child3{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child4{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:blue;
+            margin: 15px;
+        }
+        .child5{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:blue;
+            margin: 15px;
+        }
+        .child6{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child7{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:blue;
+            margin: 15px;
+        }
+        .child8{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child9{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child10{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child11{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:blue;
+            margin: 15px;
+        }
+        .child12{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child13{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child14{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child15{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        .child16{
+            flex-basis: 20%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: blue;
+            margin: 15px;
+        }
+        @media screen and (max-width:850px){
+            .child1{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:yellow;
+            margin: 15px;
+        }
+        .child2{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:yellow;
+            margin: 15px;
+        }
+        .child3{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child4{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+            
+        }
+        .child5{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child6{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child7{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:yellow;
+            margin: 15px;
+        }
+        .child8{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child9{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child10{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child11{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child12{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child13{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child14{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: yellow;
+            margin: 15px;
+        }
+        .child15{
+            flex-basis: 25%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:yellow;
+            margin: 15px;
+        }
+        .child16{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color:yellow;
+            margin: 15px;   
+        }
+
+        }
+        @media screen and (max-width:650px){
+            .child1{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child2{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child3{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child4{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+            
+        }
+        .child5{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child6{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child7{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child8{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child9{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child10{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child11{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child12{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child13{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child14{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child15{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px;
+        }
+        .child16{
+            flex-basis: 40%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: green;
+            margin: 15px; 
+        }
+
+
+        }
+        @media screen and (max-width:400px){
+            .child1{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child2{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child3{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child4{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+            
+        }
+        .child5{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child6{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child7{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child8{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child9{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child10{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child11{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child12{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child13{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child14{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child15{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+        .child16{
+            flex-basis: 100%;
+            display: flex;
+            flex-direction: row;
+            height: 200px;
+            background-color: rebeccapurple;
+            margin: 15px;
+        }
+
+
+        }
+    
+
+        
+    </style>
+   …
+<body>
+    <div class="parent">
+        <div class="child1"></div> 
+        <div class="child2"></div>
+        <div class="child3"></div>
+        <div class="child4"></div>
+        <div class="child5"></div>
+        <div class="child6"></div>
+        <div class="child7"></div>
+        <div class="child8"></div>
+        <div class="child9"></div> 
+        <div class="child10"></div>
+        <div class="child11"></div>
+        <div class="child12"></div>
+        <div class="child13"></div>
+        <div class="child14"></div>
+        <div class="child15"></div>
+        <div class="child16"></div>
+    
+    
+</body>
+</html>
